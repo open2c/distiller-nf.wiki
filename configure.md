@@ -1,0 +1,1 @@
+prepare configuration files and project file to instruct a pipeline on how your data should be processed and where your data is located.

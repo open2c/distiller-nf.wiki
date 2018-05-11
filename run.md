@@ -1,0 +1,1 @@
+This section would describe the typical launching and pipeline resuming procedures.
