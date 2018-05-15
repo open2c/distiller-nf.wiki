@@ -8,10 +8,10 @@ distiller-nf is a modular Hi-C mapping pipeline for reproducible data analysis.
 
 This wiki aims to provide typical usage information for the distiller pipeline.
 
-[Installation](./install.md)
-[Prepare input](./configure.md)
-[Launching the pipeline](./run.md)
-[Collecting the results](./results.md)
+[[Installation|install.md]]  
+[[Prepare input|configure.md]]  
+[[Launching the pipeliner|run.md]]  
+[[Collecting the results|results.md]]
 
 ## Disclaimer
 
